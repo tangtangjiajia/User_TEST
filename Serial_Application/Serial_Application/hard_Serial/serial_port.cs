@@ -12,14 +12,21 @@ using System.Windows.Forms;
 
 namespace Serial_Application.hard_Serial
 {
+    /// <summary>
+    /// 串口通信类，用于管理串口的打开、关闭、数据发送和接收
+    /// </summary>
     class serial_port  
     {
+        // 串口对象
         public SerialPort mySerialPort = new SerialPort();
-        public string mySerialPort_name { set; get; }
-        public string mySerialPort_baud { set; get; }
-        public string mySerialPort_data_bit { set; get; }
-        public string mySerialPort_parity { set; get; }
-        public string mySerialPort_stop_bit { set; get; }
+
+        
+        // 串口配置属性
+        public string mySerialPort_name { set; get; }    // 串口号
+        public string mySerialPort_baud { set; get; }    // 波特率
+        public string mySerialPort_data_bit { set; get; } // 数据位
+        public string mySerialPort_parity { set; get; }  // 校验位
+        public string mySerialPort_stop_bit { set; get; } // 停止位
 
     public delegate void Serial_ReceiveEventHandler(byte[] msg, int len);      //创建委托
     public event Serial_ReceiveEventHandler Serial_ReceiveEvent;           //创建事件
@@ -114,10 +121,15 @@ namespace Serial_Application.hard_Serial
 
 
     //    }
+        /// <summary>
+        /// 打开串口并配置串口参数
+        /// </summary>
+        /// <returns>返回布尔值，表示串口是否成功打开</returns>
         public bool Open_SerialPort()
         {
             try
             {
+                // 设置串口名称
                 mySerialPort.PortName = this.mySerialPort_name;
                 mySerialPort.BaudRate = Convert.ToInt32(this.mySerialPort_baud);//(int) (this.mySerialPort_baud); 
                 mySerialPort.DataBits =  Convert.ToInt32(this.mySerialPort_data_bit);// ;(int)Enum.Parse(typeof(int), this.mySerialPort_data_bit); // 例如：8
