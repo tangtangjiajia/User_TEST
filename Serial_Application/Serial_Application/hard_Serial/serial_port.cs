@@ -5,6 +5,11 @@ using System.Text;
 using System.Threading.Tasks;
 using System.IO.Ports; //添加串口类
 using System.Windows.Forms; 
+/*
+添加串口类，封装串口的打开、关闭、发送和接收功能，并通过事件机制将接收到的数据传递给调用者。
+
+*/
+
 namespace Serial_Application.hard_Serial
 {
     class serial_port  
@@ -17,7 +22,7 @@ namespace Serial_Application.hard_Serial
         public string mySerialPort_stop_bit { set; get; }
 
     public delegate void Serial_ReceiveEventHandler(byte[] msg, int len);      //创建委托
-    public event Serial_ReceiveEventHandler Serial_ReceiveEvent;         //创建事件
+    public event Serial_ReceiveEventHandler Serial_ReceiveEvent;           //创建事件
         //public void serial_port( UInt16 sts)
         //{
         //    this.mySerialPort = new SerialPort();
