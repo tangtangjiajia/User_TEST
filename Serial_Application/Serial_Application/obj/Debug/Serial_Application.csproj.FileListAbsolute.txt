@@ -1,0 +1,9 @@
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\bin\Debug\Serial_Application.exe.config
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\bin\Debug\Serial_Application.exe
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\bin\Debug\Serial_Application.pdb
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\obj\Debug\Serial_Application.csprojResolveAssemblyReference.cache
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\obj\Debug\Serial_Application.Properties.Resources.resources
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\obj\Debug\Serial_Application.csproj.GenerateResource.Cache
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\obj\Debug\Serial_Application.exe
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\obj\Debug\Serial_Application.pdb
+E:\Work\Aim_work\05soft_prj\Serial_Test\Serial_Application\Serial_Application\obj\Debug\Serial_Application.Form1.resources
